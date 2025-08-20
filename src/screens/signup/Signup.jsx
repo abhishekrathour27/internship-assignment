@@ -25,7 +25,7 @@ const Signup = () => {
             const existingDataString = localStorage.getItem("signUp");
             const parsed = existingDataString ? JSON.parse(existingDataString) : [];
             userData = Array.isArray(parsed) ? parsed : [];
-            reset()
+            reset();
         } catch (error) {
             userData = [];
         }
